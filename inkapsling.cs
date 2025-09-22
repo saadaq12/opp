@@ -1,9 +1,14 @@
 namespace program
 {
-    public class person
+    public class Person
     {
-        public string name;
+        private string name;
         public int age;
+        public string Name 
+        {
+            get { return name; }
+            set { name = value; }
+        }
 
         public void introduce()
         {
