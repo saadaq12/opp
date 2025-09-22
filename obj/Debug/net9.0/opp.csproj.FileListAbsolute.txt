@@ -12,3 +12,4 @@
 /Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.pdb
 /Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.genruntimeconfig.cache
 /Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/ref/opp.dll
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.sourcelink.json
