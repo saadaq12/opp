@@ -1,0 +1,14 @@
+/Users/imraanmohamudali/Desktop/opp/bin/Debug/net9.0/opp
+/Users/imraanmohamudali/Desktop/opp/bin/Debug/net9.0/opp.deps.json
+/Users/imraanmohamudali/Desktop/opp/bin/Debug/net9.0/opp.runtimeconfig.json
+/Users/imraanmohamudali/Desktop/opp/bin/Debug/net9.0/opp.dll
+/Users/imraanmohamudali/Desktop/opp/bin/Debug/net9.0/opp.pdb
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.AssemblyInfoInputs.cache
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.AssemblyInfo.cs
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.csproj.CoreCompileInputs.cache
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.dll
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/refint/opp.dll
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.pdb
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/opp.genruntimeconfig.cache
+/Users/imraanmohamudali/Desktop/opp/obj/Debug/net9.0/ref/opp.dll
