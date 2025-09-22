@@ -4,7 +4,7 @@ using program;
 Bird bird1 = new Bird();
 bird1.name = "Riana";
 bird1.type = "Eagle";
-bird1.WingColor = "Black";
+bird1.WingColor = "Black and blue";
 bird1.Speak();
 Console.WriteLine($"The wing color of {bird1.name} is {bird1.WingColor}");
 
